@@ -12,14 +12,11 @@ Cohorte: Cohorte 8
 2. ENLACES
 ================================================================================
 Repositorio en GitHub: https://github.com/jose0507-max/moo-prueba-tecnica-oficial
-Sitio publicado: [Completar con la URL del sitio publicado]
+Sitio publicado: 
 
 ================================================================================
 3. CAPTURAS Y VALIDACION W3C
 ================================================================================
-Vista escritorio (1440 px): [Agregar ruta de captura, ej. assets/img/desktop-1440.png]
-Vista movil (375 px): [Agregar ruta de captura, ej. assets/img/mobile-375.png]
-Validador W3C (HTML / CSS): [Agregar ruta de captura de validacion W3C]
 
 ================================================================================
 4. ESTRUCTURA DEL PROYECTO
@@ -95,3 +92,5 @@ Donde esta documentado: En el archivo PROMPTS.md en la raiz del proyecto.
   Para mantener la pagina como maquetacion pura sin JS, se usaron etiquetas
   nativas <details> y <summary> en preguntas frecuentes y enlaces circulares
   (#testimonial-1, #testimonial-2, #testimonial-3) con :target en testimonios.
+
+
