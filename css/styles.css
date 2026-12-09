@@ -39,19 +39,36 @@ header {
 .navbar {
     width: 100%;
     display: flex;
+    align-items: center;
     justify-content: space-between;
     margin-top: 30px;
 }
 
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text);
+    text-decoration: none;
+}
+
 .nav-container {
-    width: 30%;
+    width: auto;
 }
 
 .navlist {
     display: flex;
-    width: 100%;
-    justify-content: space-between;
+    gap: 28px;
     list-style-type: none;
+}
+
+.nav-item a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav-item a:hover {
+    color: var(--color-accent);
 }
 
 .hero {
@@ -68,6 +85,10 @@ header {
     font-size: 60px;
     width: 70%;
     text-align: center;
+}
+
+.hero-accent {
+    color: var(--color-accent);
 }
 
 .hero-text {
@@ -90,10 +111,6 @@ header {
     margin-top: 20px;
 }
 
-.signup-form:has(input:invalid:not(:placeholder-shown)) {
-    border-color: var(--color-error);
-}
-
 .signup-form input {
     flex: 1;
     border: none;
@@ -106,10 +123,6 @@ header {
 
 .signup-form input::placeholder {
     color: var(--color-muted);
-}
-
-.signup-form input:invalid:not(:placeholder-shown) {
-    color: var(--color-error);
 }
 
 .signup-form button {
@@ -164,7 +177,8 @@ header {
     color: var(--color-on-accent);
     border-radius: var(--radius-pill);
     text-align: center;
-    width: 120px;
+    width: fit-content;
+    padding: 4px 16px;
 }
 
 
@@ -188,7 +202,8 @@ header {
     color: var(--color-on-accent);
     border-radius: var(--radius-pill);
     text-align: center;
-    width: 120px;
+    width: fit-content;
+    padding: 4px 16px;
 }
 
 .hiw-images {
@@ -257,10 +272,6 @@ header {
 }
 
 .question {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
     padding: 22px 0;
     border-top: 1px solid rgba(138, 147, 166, 0.25);
 }
@@ -269,10 +280,35 @@ header {
     border-bottom: 1px solid rgba(138, 147, 166, 0.25);
 }
 
+.question-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.question-summary::-webkit-details-marker {
+    display: none;
+}
+
 .question-text {
     color: var(--color-text);
     font-size: 16px;
     line-height: 1.5;
+}
+
+.question-answer {
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 12px;
+    padding-right: 44px;
+}
+
+.question[open] .button-question {
+    transform: rotate(90deg);
 }
 
 .contact {
@@ -323,6 +359,11 @@ header {
     transform: translateX(2px);
 }
 
+.testimonials {
+    width: 65%;
+    margin-bottom: 80px;
+}
+
 .testimonials-top {
     display: flex;
     justify-content: space-between;
@@ -338,45 +379,48 @@ header {
 .arrow {
     width: 48px;
     height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     border: none;
     border-radius: 50%;
-    background: #2a3340;
-    color: white;
+    background: var(--color-surface);
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 600;
     cursor: pointer;
+    transition: background 0.2s, color 0.2s;
 }
 
+.arrow:hover,
 .arrow-green {
-    background: #d4ff6b;
-    color: #111;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
 }
 
-/* El carrusel: tarjetas en fila con scroll horizontal */
+/* Tarjetas de testimonios en fila */
 .testimonial-track {
     display: flex;
+    width: 100%;
     gap: 20px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-}
-
-.testimonial-track::-webkit-scrollbar {
-    display: none;
 }
 
 .testimonial-card {
-    flex: 0 0 320px;
-    /* cada tarjeta mide 320px y no se encoge */
-    scroll-snap-align: start;
+    flex: 1;
+    box-sizing: border-box;
     padding: 20px;
-    border-radius: 16px;
-    background: #1e2633;
-    color: white;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    color: var(--color-text);
+}
+
+.testimonial-card:target {
+    outline: 2px solid var(--color-accent);
 }
 
 .testimonial-green {
-    background: #d4ff6b;
-    color: #111;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
 }
 
 .testimonial-user {
@@ -437,4 +481,364 @@ header {
 .btn-outline:hover {
     background: var(--color-accent);
     color: var(--color-on-accent);
+}
+
+.site-footer {
+    background-color: var(--color-footer);
+    padding: 28px 60px;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+}
+
+.footer-links a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+/* ==============================
+   Responsive Design
+   ============================== */
+
+/* 1. Tablet horizontal / pantalla mediana (hasta 1024px) */
+@media (max-width: 1024px) {
+    header {
+        margin: 0 32px;
+    }
+
+    .navbar {
+        align-items: center;
+        gap: 20px;
+    }
+
+    .nav-container {
+        width: auto;
+    }
+
+    .navlist {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .hero {
+        margin-top: 100px;
+        padding: 0 24px;
+    }
+
+    .hero-title {
+        font-size: 48px;
+        width: 85%;
+    }
+
+    .hero-text {
+        width: 70%;
+    }
+
+    .about {
+        width: 85%;
+        height: auto;
+        align-items: center;
+        gap: 32px;
+        padding: 0;
+        margin-top: 80px;
+    }
+
+    .about-container {
+        width: 55%;
+    }
+
+    .about-img {
+        width: 320px;
+        height: 320px;
+    }
+
+    .how-it-works {
+        width: 85%;
+        margin-top: 100px;
+    }
+
+    .hiw-container {
+        width: 100%;
+        gap: 30px;
+    }
+
+    .questions {
+        width: 85%;
+        gap: 40px;
+        margin: 100px 0 80px;
+    }
+
+    .testimonials {
+        width: 85%;
+        margin-bottom: 60px;
+    }
+}
+
+/* 2. Tablet vertical (hasta 768px) - 2 columnas pasan a 1 */
+@media (max-width: 768px) {
+    header {
+        margin: 0 20px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin-top: 20px;
+    }
+
+    .nav-container {
+        width: 100%;
+    }
+
+    .navlist {
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .hero {
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 70px;
+        padding: 0 20px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+        width: 100%;
+    }
+
+    .hero-text {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .about {
+        width: 90%;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 70px;
+    }
+
+    .about-container {
+        width: 100%;
+    }
+
+    .about-container h2 {
+        font-size: 32px;
+    }
+
+    .about-container p:not(.little-title) {
+        width: 100%;
+        font-size: 17px;
+    }
+
+    .img-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .about-img {
+        width: 100%;
+        max-width: 380px;
+        height: 320px;
+    }
+
+    .how-it-works {
+        width: 90%;
+        margin-top: 70px;
+    }
+
+    .hiw-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hiw-description h2 {
+        font-size: 32px;
+    }
+
+    .questions {
+        width: 90%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 40px;
+        margin: 70px 0 60px;
+    }
+
+    .contact-title {
+        font-size: 30px;
+    }
+
+    .contact .signup-form {
+        max-width: 100%;
+    }
+
+    .testimonials {
+        width: 90%;
+    }
+
+    .testimonials-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .testimonial-track {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .testimonial-card {
+        width: 100%;
+    }
+
+    .site-footer {
+        padding: 24px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        gap: 16px 22px;
+    }
+}
+
+/* 3. Celular (hasta 480px) */
+@media (max-width: 480px) {
+    header {
+        margin: 0 16px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .navlist {
+        gap: 10px 16px;
+        font-size: 14px;
+    }
+
+    .hero {
+        margin-top: 50px;
+        padding: 0 16px;
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+        margin-top: 20px;
+    }
+
+    .signup-form {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .signup-form input {
+        min-width: 0;
+        padding-left: 12px;
+    }
+
+    .signup-form button {
+        padding: 10px 14px;
+    }
+
+    .about {
+        width: 92%;
+        margin-top: 50px;
+    }
+
+    .about-container h2 {
+        font-size: 26px;
+    }
+
+    .about-container p:not(.little-title) {
+        font-size: 16px;
+    }
+
+    .about-img {
+        height: 260px;
+    }
+
+    .how-it-works {
+        width: 92%;
+        margin-top: 50px;
+    }
+
+    .hiw-description h2 {
+        font-size: 26px;
+    }
+
+    .questions {
+        width: 92%;
+        margin: 50px 0 40px;
+    }
+
+    .question {
+        padding: 16px 0;
+    }
+
+    .question-text {
+        font-size: 15px;
+    }
+
+    .contact-title {
+        font-size: 26px;
+    }
+
+    .testimonials {
+        width: 92%;
+        margin-bottom: 40px;
+    }
+
+    .testimonial-card {
+        padding: 16px;
+    }
+
+    .arrow {
+        width: 40px;
+        height: 40px;
+    }
+
+    .site-footer {
+        padding: 24px 16px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        gap: 14px 20px;
+    }
 }

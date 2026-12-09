@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Software valhalla</title>
+    <title>Valhalla</title>
     <link rel="stylesheet" href="./css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,16 +12,16 @@
 </head>
 
 <body>
-    <header>
+    <header id="home">
         <nav class="navbar">
-            <h1>Software Valhalla</h1>
+            <a href="#home" class="logo">Valhalla</a>
             <div class="nav-container">
                 <ul class="navlist">
-                    <li class="nav-item">Home</li>
-                    <li class="nav-item">About us</li>
-                    <li class="nav-item">Service</li>
-                    <li class="nav-item">Testimonials</li>
-                    <li class="nav-item">Pricing</li>
+                    <li class="nav-item"><a href="#home">Inicio</a></li>
+                    <li class="nav-item"><a href="#about">Nosotros</a></li>
+                    <li class="nav-item"><a href="#services">Servicios</a></li>
+                    <li class="nav-item"><a href="#faq">Preguntas</a></li>
+                    <li class="nav-item"><a href="#testimonials">Testimonios</a></li>
                 </ul>
             </div>
         </nav>
@@ -29,41 +29,33 @@
 
     <main class="main-content">
         <section class="hero">
-            <h2 class="hero-title">Smarter Solution To Grow Your Buisness Online</h2>
-            <p class="hero-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum ut laboriosam
-                necessitatibus nisi quidem ullam accusantium sequi nostrum voluptatem, odit doloribus ad reiciendis
-                dolore. Molestiae nulla quae officia a tempore.</p>
+            <h1 class="hero-title"><span class="hero-accent">Soluciones inteligentes para hacer crecer</span> tu negocio en línea</h1>
+            <p class="hero-text">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
             <form class="signup-form">
-                <input type="email" placeholder="example@gmail.com">
-                <button type="submit">Signup</button>
+                <input type="email" placeholder="tu@correo.com">
+                <button type="submit">Suscribirme</button>
             </form>
         </section>
 
         <section class="about" id="about">
             <div class="about-container">
-                <p class="little-title">About</p>
+                <p class="little-title">Nosotros</p>
 
-                <h2 class="about-title">The Best Place To Audit Your Software</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, delectus, unde sequi at illum
-                    quisquam, quidem molestiae molestias reiciendis accusantium tempore nobis cum non sint aspernatur in
-                    nam? Perspiciatis deleniti tempore aliquid explicabo consequuntur recusandae, atque quam reiciendis
-                    reprehenderit repellendus!</p>
-                <button class="btn btn-primary btn-about">Learn more</button>
+                <h2 class="about-title">El mejor lugar para auditar tu software</h2>
+                <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+                <a href="#services" class="btn btn-primary btn-about">Conoce más →</a>
             </div>
             <div class="img-container">
-                <img class="about-img" src="./assets/img/shadow-code-master-stockcake.jpg" alt="">
+                <img class="about-img" src="./assets/img/shadow-code-master-stockcake.jpg" alt="Persona programando">
             </div>
         </section>
 
-        <section class="how-it-works">
+        <section class="how-it-works" id="services">
             <div class="hiw-container">
                 <div class="hiw-description">
-                    <p class="hiw-little">How It Works</p>
-                    <h2>We Support Our Partner All Over The World</h2>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi neque odit non iure,
-                        repellendus veniam recusandae expedita voluptatum ea quaerat modi accusantium laudantium
-                        eligendi facere sequi quam, quasi debitis delectus beatae in earum inventore distinctio quidem
-                        quia. Cumque a iste sit enim, modi velit.</p>
+                    <p class="hiw-little">Cómo funciona</p>
+                    <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+                    <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
                 </div>
 
                 <div class="hiw-info">
@@ -76,28 +68,23 @@
                             </svg>
                         </div>
                         <div class="info-text">
-                            <h3>Publishing</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus excepturi dolor illo
-                                veritatis tempore in soluta minus voluptatem esse quo maxime nesciunt ex, totam laborum
-                                facilis aut neque vero?</p>
+                            <h3>Publicación</h3>
+                            <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
                         </div>
                     </div>
                     <div class="info">
                         <div class="hiw-images" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M3  border-left: none;
-    border-right: none;3v18h18" />
+                                <path d="M3 3v18h18" />
                                 <path d="M18 17V9" />
                                 <path d="M13 17V5" />
                                 <path d="M8 17v-3" />
                             </svg>
                         </div>
                         <div class="info-text">
-                            <h3>Analytics</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus excepturi dolor illo
-                                veritatis tempore in soluta minus voluptatem esse quo maxime nesciunt ex, totam laborum
-                                facilis aut neque vero?</p>
+                            <h3>Analítica</h3>
+                            <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
                         </div>
                     </div>
                     <div class="info">
@@ -111,10 +98,8 @@
                             </svg>
                         </div>
                         <div class="info-text">
-                            <h3>Engagement</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus excepturi dolor illo
-                                veritatis tempore in soluta minus voluptatem esse quo maxime nesciunt ex, totam laborum
-                                facilis aut neque vero?</p>
+                            <h3>Acompañamiento</h3>
+                            <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
                         </div>
                     </div>
                 </div>
@@ -122,85 +107,103 @@
 
         </section>
 
-        <section class="questions">
+        <section class="questions" id="faq">
             <div class="question-container">
-                <div class="question">
-                    <p class="question-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-                    <button class="button-question"><span>⟹</span></button>
-                </div>
-                <div class="question">
-                    <p class="question-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-                    <button class="button-question"><span>⟹</span></button>
-                </div>
-                <div class="question">
-                    <p class="question-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-                    <button class="button-question"><span>⟹</span></button>
-                </div>
-
+                <details class="question">
+                    <summary class="question-summary">
+                        <span class="question-text">¿Cómo me registro en el servicio?</span>
+                        <span class="button-question" aria-hidden="true">⟹</span>
+                    </summary>
+                    <p class="question-answer">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                </details>
+                <details class="question">
+                    <summary class="question-summary">
+                        <span class="question-text">¿Qué debo preparar antes de empezar?</span>
+                        <span class="button-question" aria-hidden="true">⟹</span>
+                    </summary>
+                    <p class="question-answer">Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                </details>
+                <details class="question">
+                    <summary class="question-summary">
+                        <span class="question-text">¿Mi empresa necesita un equipo técnico propio?</span>
+                        <span class="button-question" aria-hidden="true">⟹</span>
+                    </summary>
+                    <p class="question-answer">No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+                </details>
             </div>
             <div class="contact">
-                <h2 class="contact-title">How Can I Help You</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta harum voluptate velit nemo ratione,
-                    labore iusto ad assumenda deleniti deserunt repellat voluptates non eum accusamus inventore vero,
-                    dolorem nisi quis!</p>
+                <h2 class="contact-title">¿Cómo podemos ayudarte?</h2>
+                <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
                 <form class="signup-form">
-                    <input type="email" placeholder="example@gmail.com">
-                    <button type="submit">Signup</button>
+                    <input type="email" placeholder="tu@correo.com">
+                    <button type="submit">Suscribirme</button>
                 </form>
             </div>
         </section>
 
-        <section class="testimonials">
+        <section class="testimonials" id="testimonials">
             <div class="testimonials-top">
                 <div>
-                    <p class="little-title">Testimonials</p>
-                    <h2>What Our Client Said About Us</h2>
+                    <p class="little-title">Testimonios</p>
+                    <h2>Lo que dicen nuestros clientes</h2>
                 </div>
 
                 <div class="arrows">
-                    <button class="arrow" id="prev">←</button>
-                    <button class="arrow arrow-green" id="next">→</button>
+                    <a href="#testimonial-1" class="arrow arrow-green" aria-label="Testimonio 1">1</a>
+                    <a href="#testimonial-2" class="arrow" aria-label="Testimonio 2">2</a>
+                    <a href="#testimonial-3" class="arrow" aria-label="Testimonio 3">3</a>
                 </div>
             </div>
 
             <div class="testimonial-track">
-                <article class="testimonial-card testimonial-green">
+                <article class="testimonial-card testimonial-green" id="testimonial-1">
                     <div class="testimonial-user">
-                        <img src="./assets/img/foto3.jpeg" alt="Amelia Joseph">
+                        <img src="./assets/img/foto3.jpeg" alt="Amelia Ortiz">
                         <div>
-                            <h3>Amelia Joseph</h3>
-                            <p>Chief Manager</p>
+                            <h3>Amelia Ortiz</h3>
+                            <p>Gerente general</p>
                         </div>
                     </div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus excepturi dolor illo.</p>
+                    <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
                 </article>
 
-                <article class="testimonial-card">
+                <article class="testimonial-card" id="testimonial-2">
                     <div class="testimonial-user">
-                        <img src="./assets/img/foto2.jpg" alt="Jacob Joshua">
+                        <img src="./assets/img/foto2.jpg" alt="Jacobo Restrepo">
                         <div>
-                            <h3>Jacob Joshua</h3>
-                            <p>Chief Manager</p>
+                            <h3>Jacobo Restrepo</h3>
+                            <p>CTO</p>
                         </div>
                     </div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus excepturi dolor illo.</p>
+                    <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
                 </article>
 
-                <article class="testimonial-card">
+                <article class="testimonial-card" id="testimonial-3">
                     <div class="testimonial-user">
-                        <img src="./assets/img/foto1.jpg" alt="Chelsea">
+                        <img src="./assets/img/foto1.jpg" alt="Mariana Quintero">
                         <div>
-                            <h3>Chealsea Williams</h3>
-                            <p>Chief Technologie Officer</p>
+                            <h3>Mariana Quintero</h3>
+                            <p>Líder de producto</p>
                         </div>
                     </div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed ducimus excepturi dolor illo.</p>
+                    <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
                 </article>
             </div>
         </section>
 
     </main>
 
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+            <ul class="footer-links">
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+                <li><a href="#home">Volver arriba ↑</a></li>
+            </ul>
+        </div>
+    </footer>
 
 </body>
 
